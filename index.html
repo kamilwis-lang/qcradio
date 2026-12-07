@@ -72,7 +72,7 @@
       <button class="car-btn prev" aria-label="Poprzedni zrzut">‹</button>
       <button class="car-btn next" aria-label="Następny zrzut">›</button>
     </div>
-    <div class="car-dots" id="carDots"><button aria-label="Zrzut 1" class="on"></button><button aria-label="Zrzut 2"></button><button aria-label="Zrzut 3"></button><button aria-label="Zrzut 4"></button><button aria-label="Zrzut 5"></button></div>
+    <div class="car-dots" id="carDots"></div>
   </div></div>
 
   <div class="band alt"><div class="wrap">
@@ -131,6 +131,9 @@ function stopAuto(){if(timer){clearInterval(timer);timer=null;}}
 if(carBox){carBox.addEventListener('mouseenter',stopAuto);carBox.addEventListener('mouseleave',startAuto);carBox.addEventListener('pointerdown',function(){stopAuto();setTimeout(startAuto,AUTO*1.5);});}
 document.addEventListener('visibilitychange',function(){document.hidden?stopAuto():startAuto();});
 var _carMove=window.carMove;window.carMove=function(dir){stopAuto();_carMove(dir);setTimeout(startAuto,AUTO*1.5);};
+var _pv=carBox&&carBox.querySelector('.car-btn.prev'),_nx=carBox&&carBox.querySelector('.car-btn.next');
+if(_pv)_pv.addEventListener('click',function(){window.carMove(-1);});
+if(_nx)_nx.addEventListener('click',function(){window.carMove(1);});
 startAuto();})();
 </script>
 </body>
