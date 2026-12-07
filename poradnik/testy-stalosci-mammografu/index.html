@@ -1,0 +1,91 @@
+<!DOCTYPE html><html lang="pl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Testy stałości mammografu — zakres, częstotliwość i dokumentacja | QC Radio</title>
+<meta name="description" content="Testy stałości mammografu: pełny zakres (AEC, PMMA, dawka gruczołowa AGD), częstotliwość i jak prowadzić dokumentację na audyt kliniczny.">
+<link rel="canonical" href="https://qcradio.pl/poradnik/testy-stalosci-mammografu/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Testy stałości mammografu — zakres, częstotliwość i dokumentacja", "description": "Zakres i częstotliwość testów stałości mammografu oraz dokumentacja gotowa na audyt kliniczny.", "inLanguage": "pl", "author": {"@type": "Organization", "name": "QC Radio (Mobimix)"}, "publisher": {"@type": "Organization", "name": "QC Radio"}, "mainEntityOfPage": "/poradnik/testy-stalosci-mammografu/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "/"}, {"@type": "ListItem", "position": 2, "name": "Poradnik", "item": "/poradnik/"}, {"@type": "ListItem", "position": 3, "name": "Testy stałości mammografu — zakres, częstotliwość i dokumentacja", "item": "/poradnik/testy-stalosci-mammografu/"}]}</script>
+<!-- PostHog (anonimowa statystyka, bez ciasteczek) -->
+<script>
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init('phc_oYMZzzndjDfRoKAxVEafG4y7TscX3vxf2wnroGPaw2g6', {
+    api_host: 'https://eu.i.posthog.com',
+    person_profiles: 'identified_only',
+    persistence: 'memory'
+  });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href$=".exe"]');
+    if (a) posthog.capture('demo_download', { href: a.href, page: location.pathname });
+  });
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="/"><img class="logo" src="/img/logo.png" alt="">QC Radio</a>
+    <button class="menu-btn" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"></path></svg></button>
+    <nav class="nav-links" id="navlinks">
+      <a href="/">Start</a>
+      <div class="nav-dd">
+        <a href="/oferta/" class="nav-dd-trigger">Oferta<span class="caret">▾</span></a>
+        <div class="nav-dd-menu">
+          <a href="/mammografia/">Mammografia</a>
+          <a href="/monitory/">Monitory diagnostyczne</a>
+          <a href="/rtg/">RTG ogólne i fluoroskopia</a>
+          <a href="/stomatologia/">Stomatologia</a>
+          <a href="/tomografia/">Tomografia komputerowa</a>
+        </div>
+      </div>
+      <a href="/cennik/">Cennik</a>
+      <a href="/poradnik/" class="active">Poradnik</a>
+      <a href="/kontakt/">Kontakt</a>
+      <a class="btn btn-primary" href="/demo/">Pobierz demo</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="band"><div class="wrap">
+<div class="breadcrumb"><a href="/">Start</a> › <a href="/poradnik/">Poradnik</a> › Testy stałości mammografu</div>
+<article class="article">
+<h1>Testy stałości mammografu — zakres, częstotliwość i dokumentacja</h1>
+<p class="lead">Mammografia ma jedne z najwyższych wymagań jakości w radiologii. Testy stałości (podstawowe) pozwalają wychwycić pogorszenie między testami specjalistycznymi. Oto zakres, częstotliwość i sposób prowadzenia dokumentacji.</p>
+
+<h2>Dlaczego testy stałości mammografu są tak ważne</h2>
+<p>Mammografia — zwłaszcza przesiewowa — wymaga stabilnej jakości obrazu przy możliwie niskiej dawce. Nawet niewielkie odchylenie detektora czy automatyki ekspozycji (AEC) wpływa na wykrywalność zmian. Dlatego testy stałości wykonuje się częściej i dokładniej niż w zwykłym RTG.</p>
+
+<h2>Zakres testów stałości mammografu</h2>
+<ul>
+<li><strong>Test dzienny / rozruchowy detektora</strong> — artefakty, jednorodność.</li>
+<li><strong>Stałość ekspozycji AEC</strong> — SNR i CNR na fantomie PMMA.</li>
+<li><strong>Pomiary na fantomie PMMA</strong> (różne grubości) i dobór parametrów.</li>
+<li><strong>Progowy kontrast</strong> i wykrywalność detali.</li>
+<li><strong>Dawka gruczołowa (AGD)</strong> — rejestr i śledzenie.</li>
+<li><strong>Siła docisku</strong> i zgodność grubości piersi.</li>
+<li><strong>Geometria pola</strong> i zgodność z detektorem.</li>
+</ul>
+
+<h2>Jak często wykonywać testy</h2>
+<p>Zakres i częstotliwość ustala się pod aparat i wymagania pracowni — od testów <strong>dziennych</strong> (artefakty, jednorodność), przez <strong>tygodniowe</strong> i <strong>miesięczne</strong>, po <strong>półroczne</strong>. Przy tylu różnych cyklach najtrudniej jest po prostu niczego nie przegapić.</p>
+
+<h2>Dokumentacja i audyt kliniczny</h2>
+<p>Pracownie mammograficzne — szczególnie w programie przesiewowym — podlegają kontroli i audytowi klinicznemu. Dokumentacja testów stałości (wyniki, terminy, trendy, historia zmian) musi być kompletna i gotowa do przedstawienia. Papierowe arkusze utrudniają pokazanie trendu i szybkie odszukanie konkretnego wyniku sprzed miesięcy.</p>
+
+<h2>Jak QC Radio pomaga</h2>
+<p>Moduł Mammografia prowadzi wszystkie testy stałości, liczy wskaźniki (SNR/CNR, kontrast, dawkę gruczołową AGD), porównuje je z kryteriami i od razu pokazuje ocenę, a karty eksportuje do PDF i XLSX. Instrukcje wizualne „jak wykonać test” prowadzą technika krok po kroku, a kalendarz pilnuje każdego cyklu.</p>
+<div class="cta-box">
+<h3>Prowadź testy podstawowe bez papieru i Excela</h3>
+<p>QC Radio pilnuje terminów, liczy wyniki według kryteriów i trzyma dokumentację gotową na kontrolę.</p>
+<div class="cta-row"><a class="btn btn-primary" href="/demo/">Pobierz demo (Windows)</a> <a class="btn btn-ghost" href="/mammografia/">Zobacz moduł</a></div>
+</div>
+</article>
+  </div></div>
+</main>
+<footer><div class="wrap foot">
+  <div><b>QC Radio</b> — kontrola jakości urządzeń radiologicznych<br>Kamil Wiśniewski Mobimix · NIP 6751403842 · ul. Wysockiej 2c/11, 31‑580 Kraków</div>
+  <div style="text-align:right">kontakt@qcradio.pl · tel. 502 178 861<br>© 2026 Mobimix. Wszelkie prawa zastrzeżone.</div>
+</div></footer>
+</body>
+</html>

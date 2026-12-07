@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="pl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>QC Radio — kontrola jakości w radiologii (testy podstawowe)</title>
+<meta name="description" content="Program do prowadzenia i dokumentowania kontroli jakości aparatów RTG, mammografów, TK i monitorów diagnostycznych. Testy podstawowe, terminy, ocena wyników i gotowość na audyt. Działa offline na Windows.">
+<link rel="canonical" href="https://qcradio.pl/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/styles.css">
+<!-- PostHog (anonimowa statystyka, bez ciasteczek) -->
+<script>
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init('phc_oYMZzzndjDfRoKAxVEafG4y7TscX3vxf2wnroGPaw2g6', {
+    api_host: 'https://eu.i.posthog.com',
+    person_profiles: 'identified_only',
+    persistence: 'memory'
+  });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href$=".exe"]');
+    if (a) posthog.capture('demo_download', { href: a.href, page: location.pathname });
+  });
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="/"><img class="logo" src="/img/logo.png" alt="">QC Radio</a>
+    <button class="menu-btn" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"></path></svg></button>
+    <nav class="nav-links" id="navlinks">
+      <a href="/" class="active">Start</a>
+      <div class="nav-dd">
+        <a href="/oferta/" class="nav-dd-trigger">Oferta<span class="caret">▾</span></a>
+        <div class="nav-dd-menu">
+          <a href="/mammografia/">Mammografia</a>
+          <a href="/monitory/">Monitory diagnostyczne</a>
+          <a href="/rtg/">RTG ogólne i fluoroskopia</a>
+          <a href="/stomatologia/">Stomatologia</a>
+          <a href="/tomografia/">Tomografia komputerowa</a>
+        </div>
+      </div>
+      <a href="/cennik/">Cennik</a>
+      <a href="/poradnik/">Poradnik</a>
+      <a href="/kontakt/">Kontakt</a>
+      <a class="btn btn-primary" href="/demo/">Pobierz demo</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+  <div class="band"><div class="wrap">
+    <div class="hero-single">
+      <div class="eyebrow">Kontrola jakości w radiologii</div>
+      <h1 style="margin-top:14px">Testy jakości urządzeń radiologicznych — bez papieru i Excela.</h1>
+      <p class="lead">QC Radio prowadzi i dokumentuje kontrolę jakości aparatów i monitorów diagnostycznych: pilnuje terminów, ocenia wyniki według kryteriów i trzyma wszystko gotowe na audyt i kontrolę.</p>
+      <div class="cta-row" style="justify-content:center">
+        <a class="btn btn-primary" href="https://github.com/kamilwis-lang/qcradio/releases/download/v1.1/QCRadioSetup.exe">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          Pobierz demo (Windows)
+        </a>
+        <a class="btn btn-ghost" href="/kontakt/">Zapytaj o wycenę</a>
+      </div>
+      <p class="note">Działa offline na Windows 10/11 · 14‑dniowe demo ze wszystkimi modułami · licencja na placówkę.</p>
+    </div>
+    <p style="text-align:center;color:var(--muted);font-size:14px;margin:34px auto 0;max-width:62ch">Prawdziwe ekrany programu — pulpit z terminami, instrukcje testów, statystyki, kalendarz i lista urządzeń.</p>
+    <div class="carousel" style="margin-top:16px">
+      <div class="car-track" id="carTrack">
+        <figure class="slide"><img src="/img/shot1.png" alt="Pulpit z zadaniami na dziś"><figcaption>Pulpit — zadania na dziś i stan testów</figcaption></figure>
+        <figure class="slide"><img src="/img/shot2.png" alt="Instrukcje wykonania testów"><figcaption>Instrukcje — jak krok po kroku wykonać każdy test</figcaption></figure>
+        <figure class="slide"><img src="/img/shot3.png" alt="Statystyki i trendy"><figcaption>Statystyki — trendy wyników i stałość ekspozycji</figcaption></figure>
+        <figure class="slide"><img src="/img/shot4.png" alt="Kalendarz terminów testów"><figcaption>Kalendarz — terminy i przypomnienia</figcaption></figure>
+        <figure class="slide"><img src="/img/shot5.png" alt="Lista urządzeń placówki"><figcaption>Urządzenia — aparaty i monitory placówki</figcaption></figure>
+      </div>
+      <button class="car-btn prev" aria-label="Poprzedni zrzut">‹</button>
+      <button class="car-btn next" aria-label="Następny zrzut">›</button>
+    </div>
+    <div class="car-dots" id="carDots"><button aria-label="Zrzut 1" class="on"></button><button aria-label="Zrzut 2"></button><button aria-label="Zrzut 3"></button><button aria-label="Zrzut 4"></button><button aria-label="Zrzut 5"></button></div>
+  </div></div>
+
+  <div class="band alt"><div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Dla kogo</div>
+      <h2>Dla placówek, które muszą robić i dokumentować kontrolę jakości</h2>
+      <p>Mammografia, RTG ogólne, stomatologia, tomografia komputerowa i monitory diagnostyczne — w jednym programie, obsługiwanym przez technika, kierownika pracowni i osobę odpowiedzialną za QC.</p>
+    </div>
+    <div class="chips">
+      <span class="chip">Pracownie mammograficzne</span>
+      <span class="chip">Pracownie RTG</span>
+      <span class="chip">Gabinety stomatologiczne</span>
+      <span class="chip">Pracownie TK</span>
+      <span class="chip">Stacje opisowe i przeglądowe</span>
+    </div>
+    <div class="grid g-3" style="margin-top:28px">
+      <div class="card">
+        <span class="mod-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3 5-6" stroke-linecap="round" stroke-linejoin="round"></path><rect x="3" y="4" width="18" height="16" rx="2"></rect></svg></span>
+        <h3 style="margin-top:12px">Gotowe na audyt</h3>
+        <p>Wyniki, terminy i historia zmian w jednym miejscu — z eksportem kart do PDF i danych do XLSX, gdy przychodzi kontrola lub audyt kliniczny.</p>
+      </div>
+      <div class="card">
+        <span class="mod-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2" stroke-linecap="round"></path></svg></span>
+        <h3 style="margin-top:12px">Nie przegapisz terminu</h3>
+        <p>Pulpit pokazuje testy na dziś, a kalendarz i przypomnienia pilnują testów tygodniowych, miesięcznych, półrocznych i rocznych.</p>
+      </div>
+      <div class="card">
+        <span class="mod-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 18V9m5 9V5m5 13v-6m5 6V8" stroke-linecap="round"></path></svg></span>
+        <h3 style="margin-top:12px">Ocena bez liczenia ręcznie</h3>
+        <p>Program sam liczy odchylenia i porównuje je z kryteriami — od razu wiesz, czy test jest zaliczony, czy niezaliczony.</p>
+      </div>
+    </div>
+    <p class="note">QC Radio jest narzędziem wspomagającym dokumentowanie kontroli jakości — nie zastępuje obowiązkowych procedur ani pomiarów wykonywanych właściwą aparaturą.</p>
+  </div></div>
+
+  <div class="band"><div class="wrap" style="text-align:center">
+    <h2 style="font-size:clamp(23px,3vw,32px)">Sprawdź program u siebie</h2>
+    <p style="color:var(--muted);margin:12px auto 0;max-width:54ch">Pobierz instalator i uruchom 14‑dniową wersję próbną ze wszystkimi modułami — offline, bez konta.</p>
+    <div class="cta-row" style="justify-content:center">
+      <a class="btn btn-primary" href="https://github.com/kamilwis-lang/qcradio/releases/download/v1.1/QCRadioSetup.exe"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" stroke-linecap="round" stroke-linejoin="round"></path></svg> Pobierz demo (Windows)</a>
+      <a class="btn btn-ghost" href="/oferta/">Zobacz moduły</a>
+    </div>
+  </div></div>
+
+</main>
+<footer><div class="wrap foot">
+  <div><b>QC Radio</b> — kontrola jakości urządzeń radiologicznych<br>Kamil Wiśniewski Mobimix · NIP 6751403842 · ul. Wysockiej 2c/11, 31‑580 Kraków</div>
+  <div style="text-align:right">kontakt@qcradio.pl · tel. 502 178 861<br>© 2026 Mobimix. Wszelkie prawa zastrzeżone.</div>
+</div></footer>
+<script>
+(function(){var track=document.getElementById('carTrack'),dotsBox=document.getElementById('carDots');if(!track)return;var slides=track.querySelectorAll('.slide');slides.forEach(function(_,i){var b=document.createElement('button');b.setAttribute('aria-label','Zrzut '+(i+1));b.onclick=function(){track.scrollTo({left:i*track.clientWidth,behavior:'smooth'});};dotsBox.appendChild(b);});function cur(){return Math.round(track.scrollLeft/track.clientWidth);}function marks(){var c=cur();dotsBox.querySelectorAll('button').forEach(function(d,i){d.classList.toggle('on',i===c);});}window.carMove=function(dir){var n=Math.max(0,Math.min(slides.length-1,cur()+dir));track.scrollTo({left:n*track.clientWidth,behavior:'smooth'});};track.addEventListener('scroll',function(){window.requestAnimationFrame(marks);});marks();})();
+</script>
+</body>
+</html>
