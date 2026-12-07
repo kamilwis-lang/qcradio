@@ -241,3 +241,10 @@ textarea.inp{resize:vertical;min-height:78px}
 .art-card h3{font-size:18px;margin-bottom:6px}
 .art-card p{color:var(--muted);font-size:14.5px}
 .art-card .more{display:inline-flex;gap:6px;color:var(--accent);font-weight:600;font-size:14px;margin-top:10px}
+/* lightbox (powiększanie zrzutów) */
+.lb-overlay{position:fixed;inset:0;background:rgba(6,11,26,.9);display:none;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top,0px)) 16px;z-index:100;cursor:zoom-out}
+.lb-overlay.on{display:flex}
+.lb-overlay img{max-width:96vw;max-height:90vh;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5);cursor:default}
+.lb-close{position:fixed;top:14px;right:16px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.lb-close:hover{background:rgba(255,255,255,.26)}
+.car-track .slide img{cursor:zoom-in}
