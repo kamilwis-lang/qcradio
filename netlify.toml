@@ -1,0 +1,4 @@
+# Statyczna strona qcradio.pl — pliki w katalogu głównym repo, bez kroku budowania.
+[build]
+  publish = "."
+  command = ""
